@@ -1,28 +1,28 @@
 class Sealctl < Formula
   desc "API keys, SSH keys, encrypted volumes and backups, approved on your phone"
   homepage "https://sealctl.com"
-  version "0.7.3"
+  version "0.7.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/sealctl/sealctl/releases/download/v0.7.3/sealctl-0.7.3-aarch64-apple-darwin.tar.gz"
-      sha256 "1574602619a74d23c777ebcec1823fbc3e13f1a081f5978fc29b2c5dbb025838"
+      url "https://github.com/sealctl/sealctl/releases/download/v0.7.4/sealctl-0.7.4-aarch64-apple-darwin.tar.gz"
+      sha256 "58ca78c95294c25b48cde520874f702907cbc7cc1ecd86d3f4726f931221f8ac"
     end
     on_intel do
-      url "https://github.com/sealctl/sealctl/releases/download/v0.7.3/sealctl-0.7.3-x86_64-apple-darwin.tar.gz"
-      sha256 "428462429e7daef183b3cd638a94318b1ec8ba15f273a90a50f18593a3fec680"
+      url "https://github.com/sealctl/sealctl/releases/download/v0.7.4/sealctl-0.7.4-x86_64-apple-darwin.tar.gz"
+      sha256 "a4ddcb839bc367f74e6ee3814917f7eab6149d29de7f8b58a1d56f42c4b6c1ee"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sealctl/sealctl/releases/download/v0.7.3/sealctl-0.7.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e33de577b5f4c8ebb202be814746b9c1b3d2bce68cf3231d5c1211db73650a55"
+      url "https://github.com/sealctl/sealctl/releases/download/v0.7.4/sealctl-0.7.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "42799c6c1af2c82325fc74d1d44e72b03f3342d2be329c332a5c8b8c2ff4a143"
     end
     on_intel do
-      url "https://github.com/sealctl/sealctl/releases/download/v0.7.3/sealctl-0.7.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "44299c7eec14f1cd477a3951df5b81f1536ab66755dc7b3c01ba4c187eaac3a7"
+      url "https://github.com/sealctl/sealctl/releases/download/v0.7.4/sealctl-0.7.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "37216fb6eb5f9ca84722b114d044e7c980a8b79056327b7423039f67f0995cc6"
     end
   end
 
